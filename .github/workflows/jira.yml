@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Check for JIRA ISSUE
         id: check
-        uses: supplypike/jira-pr-link-action@v4
+        uses: supplypike/jira-pr-link-action@3587bc1346bb07d198af3c9fe513470cae57e7df # v4
         with:
           ignore-author: |
             dependabot[bot]
